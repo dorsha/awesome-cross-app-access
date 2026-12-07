@@ -78,7 +78,7 @@ sequenceDiagram
 - [Authorize MCP connectors for your organization](https://support.claude.com/en/articles/15537633-authorize-mcp-connectors-for-your-entire-organization) - Admin-facing setup guide for Claude.
 - [VS Code enterprise-managed MCP authentication](https://code.visualstudio.com/updates/v1_123#_enterprise-managed-mcp-authentication-preview) - EMA support in the VS Code MCP client.
 - [agentgateway Cross-App Access](https://agentgateway.dev/docs/kubernetes/main/security/backend-authn-cross-app-access/) - ID-JAG as a backend authentication method in an agent gateway.
-- [MintMCP Cross App Access](https://www.mintmcp.com/docs/cross-app-access) - Gateway that requests an ID-JAG from your Okta org per user, then exchanges it at each MCP server's authorization server. Enterprise plans, enabled on request.
+- [Mintive (formerly MintMCP) Cross App Access](https://mintive.com/docs/cross-app-access) - Gateway that requests an ID-JAG from your Okta org per user, then exchanges it at each MCP server's authorization server. Enterprise plans, enabled on request.
 - [LiteLLM v1.95.0](https://docs.litellm.ai/release_notes/v1.95.0/v1-95-0) - Stores the enterprise IdP identity assertion at SSO login for EMA egress, the first EMA groundwork in its MCP gateway.
 
 ## Issuers
