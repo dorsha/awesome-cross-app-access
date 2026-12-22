@@ -147,6 +147,7 @@ Applications that let an enterprise IdP govern access to their API or MCP server
 - [xaa.dev](https://xaa.dev/) - Free hosted sandbox for exploring and debugging XAA flows with no setup.
 - [client.xaa.rocks](https://client.xaa.rocks) - Test requesting app you can point at your own IdP.
 - [motd.xaa.rocks](https://motd.xaa.rocks) - Test resource app and API for validating your ID-JAG issuance.
+- [mustbreak](https://github.com/dyokto/mustbreak) - Sends an authorization server ID-JAGs with the wrong audience, expired ones and replayed ones, and reports which it accepts. CLI and GitHub Action.
 
 ## Articles
 
